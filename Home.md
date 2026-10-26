@@ -5,7 +5,7 @@ Documentation for using **First Person PAL Expansion** (`fp_pal`) as a library: 
 ---
 
 ## Table of Contents
-
+[Blockbench](#blockbench)
 1. [Requirements](#requirements)
 2. [Bone conventions](#bone-conventions)
 3. [Animation format](#animation-format)
@@ -15,6 +15,12 @@ Documentation for using **First Person PAL Expansion** (`fp_pal`) as a library: 
 7. [Java API](#java-api)
 8. [Examples](#examples)
 
+---
+## Blockbench
+Blockbench plugin and .bbmodel
+
+https://github.com/RazorPlay01/First-Person-PAL-Expansion/tree/master/blockbench
+---
 ---
 
 ## Requirements
